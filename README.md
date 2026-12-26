@@ -1,6 +1,6 @@
 # Restaurant Analytics (Power BI)
 
-A three-page interactive report on why contribution profit
+A three-page interactive report with an Insights page on why contribution profit
 declined despite rising order volume.
 
 **Tools:** Power BI Desktop, Power Query, DAX
